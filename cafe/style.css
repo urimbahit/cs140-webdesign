@@ -7,6 +7,21 @@
     cursor: url('https://cdn.cursors-4u.net/previews/brown-cat-s-paw-88bb2440-32.webp') 32 32, auto !important;
 }
 
+h1,
+h2,
+h3 {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+main {
+    font-family: "Libre Franklin", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
 main img {
     width: 100%;
 }
@@ -17,9 +32,9 @@ body {
 }
 
 header {
-    background-image: url(cafe_assets/Cozy\ Cat\ Café\ Wallpaper.png);
+    background-image: url(cafe_assets/2.png);
     background-attachment: fixed;
-    background-size: cover;
+    background-size: contain;
     /* background-image: url(cafe_assets/Cozy\ Cat\ Café\ Wallpaper.png) */
 }
 
@@ -72,7 +87,7 @@ header nav a {
     color: #1A1A1A;
 }
 
-header nav a:hover{
+header nav a:hover {
     color: #D98B3F;
     font-size: 1.3rem;
     transition: 0.5s ease;
@@ -81,6 +96,8 @@ header nav a:hover{
 .focus-nav {
     box-shadow: 0px -8px 8px -8px black;
     padding-bottom: 0.6rem;
+    color: #D98B3F;
+    font-size: 1.3rem;
 }
 
 .main-container {
@@ -227,11 +244,11 @@ table tr:hover td {
     flex: 2;
     min-width: 0;
     margin: 0.5rem auto;
-    margin-bottom: 1.5rem;   
+    margin-bottom: 1.5rem;
     padding: 20px;
 }
 
-.etiquette img{
+.etiquette img {
     width: 75px;
 }
 
@@ -247,44 +264,116 @@ table tr:hover td {
     text-align: center;
 }
 
-.hours table{
+.hours table {
     width: 100%;
     font-size: 20px;
     margin: 2rem auto;
     padding: 25px;
 }
 
-ol li{
+ol li {
     margin: 1rem auto;
 }
 
 ol li::marker {
-  font-size: 1.5em;
-  font-weight: bold;
+    font-size: 1.5em;
+    font-weight: bold;
 }
 
-hr{
+hr {
     background-color: #8B6F52;
     border: none;
     height: 3px;
 }
-/* 
+
+fieldset {
+    border: 1px solid #4E3B31;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+legend {
+    color: #4E3B31;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #4E3B31;
+    margin: 12px 0 6px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D7C6A7;
+    border-radius: 7px;
+    background-color: #F5EFE6;
+    color: #2B2B2B;
+    font-size: 15px;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.duration {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    justify-content: space-between;
+}
+
+.duration label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #F5EFE6;
+    padding: 10px 15px;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.submit {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #D98B3F;
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.submit:hover {
+    background-color: #4E3B31;
+    transition: 0.3s;
+}
+
+
 .item {
-    background: #fff5fc;
+    background: #FFF9F0;
     border-radius: 10px;
     overflow: hidden;
     width: 300px;
     padding: 10px;
-    box-shadow: 5px 5px 2px rgb(70, 70, 70);
+    box-shadow: 0px 0px 8px black;
 }
 
 .item-section {
     margin: 2rem auto;
-    padding: 2rem;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
-}  */
+}
 
 /* Color	HEX
 Charcoal Gray	#2B2B2B
