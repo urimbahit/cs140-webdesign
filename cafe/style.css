@@ -15,7 +15,8 @@ h3 {
     font-style: normal;
 }
 
-main {
+main,
+p {
     font-family: "Libre Franklin", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
@@ -35,12 +36,13 @@ header {
     background-image: url(cafe_assets/2.png);
     background-attachment: fixed;
     background-size: contain;
+    text-align: center;
     /* background-image: url(cafe_assets/Cozy\ Cat\ Café\ Wallpaper.png) */
 }
 
 footer {
     background-color: #4E3B31;
-    padding: 1rem;
+    padding: 1.5rem;
     color: #f6f4f0;
 }
 
@@ -58,7 +60,7 @@ ul li {
 }
 
 .head-logo h1 {
-    font-size: 3.5rem;
+    font-size: 4rem;
     font-family: "Lilita One", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -127,6 +129,26 @@ header nav a:hover {
     color: #f6f4f0;
 }
 
+.footer-logo a {
+    background-color: #D7C6A7;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 1rem;
+    align-items: center;
+    border-radius: 10px;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #1A1A1A;
+}
+
+.footer-logo a:hover {
+    color: #D98B3F;
+    font-size: 1.3rem;
+    transition: 0.5s ease;
+}
+
+
 .flex {
     display: flex;
     align-items: center;
@@ -174,6 +196,7 @@ main td {
 .menu tr:first-of-type th {
     background-color: #D7C6A7;
     color: #4E3B31;
+
 }
 
 .menu th[rowspan] {
@@ -182,10 +205,12 @@ main td {
     font-weight: bold;
     font-size: 20px;
     width: 25%;
+    border: 1px solid #4E3B31;
 }
 
 .menu td {
     text-align: center;
+
 }
 
 .services th {
@@ -202,6 +227,7 @@ main td {
 .services td:first-child {
     font-weight: bold;
     color: #4E3B31;
+
 }
 
 .services td:nth-child(2) {
@@ -248,8 +274,8 @@ table tr:hover td {
     padding: 20px;
 }
 
-.etiquette img {
-    width: 75px;
+.etiquette iframe {
+    width: 100%;
 }
 
 .hours {
@@ -373,6 +399,86 @@ textarea {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
+}
+
+.cat {
+    display: flex;
+    gap: 20px;
+}
+
+.cat figure {
+    flex: 1;
+    width: 300px;
+    background: #FFF9F0;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 10px;
+    box-shadow: 0px 0px 8px black;
+    text-align: center;
+}
+
+
+@media screen and (max-width: 999px) {
+
+    header {
+        background-image: url(cafe_assets/Cozy\ Cat\ Café\ Wallpaper.png);
+    }
+
+    header nav {
+        display: flex;
+        flex-direction: column;
+        gap: 0rem;
+        height: auto;
+        border-top: 2px solid #4E3B31;
+        border-bottom: 2px solid #4E3B31;
+    }
+
+    header nav a {
+        background-color: #D7C6A7;
+        text-decoration: none;
+        padding: 0.5rem;
+        align-items: center;
+        border-radius: 0;
+        color: #1A1A1A;
+        box-shadow: none;
+
+    }
+
+    .focus-nav {
+        box-shadow: none;
+    }
+
+    .main-container {
+        width: 100%;
+    }
+
+    .footer-logo {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        justify-content: none;
+        gap: 1rem;
+    }
+
+    .item-section {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .item {
+        width: 100%;
+    }
+
+    .asidism {
+        display: flex;
+        flex-direction: column-reverse;
+        width: 100%;
+    }
+
+    aside {
+        width: 100%;
+    }
 }
 
 /* Color	HEX
