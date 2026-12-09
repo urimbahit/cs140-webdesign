@@ -205,7 +205,7 @@ main td {
     font-weight: bold;
     font-size: 20px;
     width: 25%;
-    border: 1px solid #4E3B31;
+    border: 1px solid #FFF0DC;
 }
 
 .menu td {
@@ -402,21 +402,29 @@ textarea {
 }
 
 .cat {
+    margin: 2rem auto;
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
 }
 
-.cat figure {
-    flex: 1;
-    width: 300px;
+.cat-id {
+    width: 100%;
     background: #FFF9F0;
     border-radius: 10px;
     overflow: hidden;
-    padding: 10px;
+    padding: 1.5rem 0 1rem 1.5rem;
     box-shadow: 0px 0px 8px black;
     text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
 }
 
+.cat-info{
+    width:80%;
+    margin: 0 auto;
+}
 
 @media screen and (max-width: 999px) {
 
@@ -461,7 +469,7 @@ textarea {
         gap: 1rem;
     }
 
-    .item-section {
+    .item-section, .cat {
         display: flex;
         flex-wrap: wrap;
     }
