@@ -46,6 +46,10 @@ footer {
     color: #f6f4f0;
 }
 
+#footer-logo{
+    width: 50px;
+}
+
 ul li {
     list-style-position: inside;
     list-style-image: url(cafe_assets/paw.png);
@@ -472,7 +476,6 @@ textarea {
         flex-direction: column;
         width: 100%;
         align-items: center;
-        justify-content: none;
         gap: 1rem;
     }
 
