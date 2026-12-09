@@ -60,14 +60,21 @@ ul li {
 }
 
 .head-logo h1 {
-    font-size: 4rem;
+    /* font-size: 4rem; */
+    font-size: clamp(1.5rem, 5vw, 4rem);
     font-family: "Lilita One", sans-serif;
     font-weight: 400;
     font-style: normal;
 }
 
+.head-logo img {
+    width: clamp(80px, 18vw, 200px);
+    height: auto;
+}
+
 .head-logo p {
-    font-size: 2rem;
+    /* font-size: 2rem; */
+    font-size: clamp(0.8rem, 2.5vw, 2rem);
 }
 
 header nav {
@@ -421,8 +428,8 @@ textarea {
     align-items: center;
 }
 
-.cat-info{
-    width:80%;
+.cat-info {
+    width: 80%;
     margin: 0 auto;
 }
 
@@ -469,7 +476,8 @@ textarea {
         gap: 1rem;
     }
 
-    .item-section, .cat {
+    .item-section,
+    .cat {
         display: flex;
         flex-wrap: wrap;
     }
@@ -488,20 +496,3 @@ textarea {
         width: 100%;
     }
 }
-
-/* Color	HEX
-Charcoal Gray	#2B2B2B
-Coffee Brown	#4E3B31
-Warm Beige	#D7C6A7
-Cream	#F5EFE6
-Cat Orange	#D98B3F
-Dusty Gray	#A7A7A7
-Sage Green	#7A8F6B
-Wood Brown	#8B6F52
-Soft Black	#1A1A1A */
-/* 
-- Backgrounds: Cream and Warm Beige
-- Logo and text: Charcoal Gray
-- Furniture and accents: Coffee Brown and Wood Brown
-- Highlights: Cat Orange
-- Plants and decorative details: Sage Green */
